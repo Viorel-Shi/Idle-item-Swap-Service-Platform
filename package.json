@@ -1,0 +1,17 @@
+{
+  "name": "campus-swap-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园智能物联闲置置换服务平台（H5 / Windows / Android 一套代码）",
+  "scripts": {
+    "server": "npm --prefix server start",
+    "gen-images": "node server/scripts/gen-images.js",
+    "h5:dev": "npm --prefix frontend run dev:h5",
+    "h5:build": "npm --prefix frontend run build:h5",
+    "desktop:dev": "npm --prefix electron run start",
+    "desktop:dist": "npm --prefix electron run dist"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

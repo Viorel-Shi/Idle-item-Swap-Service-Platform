@@ -1,0 +1,57 @@
+{
+  "name": "campus-swap-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园智能物联闲置置换服务平台 - Windows 桌面客户端",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.campus.swap",
+    "productName": "校园置换",
+    "copyright": "校园智能物联闲置置换服务平台",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "校园置换",
+      "artifactName": "campus-swap-setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "campus-swap-portable-${version}.${ext}"
+    }
+  }
+}

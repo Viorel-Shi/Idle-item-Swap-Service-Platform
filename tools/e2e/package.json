@@ -1,0 +1,12 @@
+{
+  "name": "campus-swap-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园闲置置换平台端到端测试（Electron 驱动真实 UI）",
+  "scripts": {
+    "test": "node check-electron.js && node check-pages.js && node check-register.js && node check-relogin.js"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
